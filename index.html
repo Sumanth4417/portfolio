@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sumanth Dudala’s portfolio of web development, Java and data analysis projects.">
+  <meta name="color-scheme" content="light">
+  <title>Sumanth Dudala | Developer Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Sumanth Dudala home"><span aria-hidden="true">SD</span> Sumanth Dudala</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Web development · Java · Data analysis</p>
+        <h1>I’m Sumanth Dudala.</h1>
+        <p class="lede">I build web tools for everyday tasks and use data to check that they work as intended.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View my projects</a>
+          <a class="button outline" href="https://github.com/Sumanth4417">GitHub profile</a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="about" aria-labelledby="about-title">
+      <div class="split">
+        <h2 id="about-title">About me</h2>
+        <div>
+          <p>During my placement with Docklands Creative, I worked on DC CohortTrack, a portal for recording student attendance and independent work. I worked through the student registration and staff review journeys, revised layouts after feedback, and checked how the portal behaved on desktop and mobile.</p>
+          <p>That project made me interested in the rules behind the interface. When I worked on weekly reporting, I built a separate Java tool to check how overlapping attendance and worklogs should be counted.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Projects</h2>
+        <article class="feature">
+          <div class="feature-copy">
+            <p class="meta">Java 21 · JUnit · CSV</p>
+            <h3>Weekly Hours Audit</h3>
+            <p>I built a command-line tool that turns a student roster and activity export into a weekly report. It counts overlapping minutes once, keeps students with zero hours visible, and flags records that need review.</p>
+            <p class="proof">I checked three synthetic results by hand and reproduced them from a fresh clone. All 10 tests passed.</p>
+            <div class="actions">
+              <a class="button primary" href="./weekly-hours-case-study.pdf">Read the case study (PDF)</a>
+              <a class="text-link" href="https://github.com/Sumanth4417/weekly-hours-audit">View Java source</a>
+            </div>
+          </div>
+          <figure>
+            <img src="./report-preview.png" alt="Sample report showing 180, 45 and zero minutes for three fictional students. The first row is flagged for overlap.">
+            <figcaption>Sample output using fictional student records.</figcaption>
+          </figure>
+        </article>
+        <article class="placement">
+          <div>
+            <p class="meta">Docklands Creative placement · WordPress · Elementor Pro</p>
+            <h3>DC CohortTrack</h3>
+          </div>
+          <div>
+            <p>I helped build a portal where placement students record session attendance and independent work, and staff review applications and weekly progress. I refined the student and staff screens in Elementor Pro after feedback and tested their navigation on desktop and mobile.</p>
+            <p><strong>What I learned.</strong> I learned to map workflows for different roles, think through access states such as pending approval, and turn attendance and worklog rules into test cases. I also practised responsive layout and checking reported hours against a CSV export.</p>
+          </div>
+        </article>
+        <div class="project-grid">
+          <article>
+            <p class="meta">SQL</p>
+            <h3>E-commerce Business Analysis</h3>
+            <p>I queried sales data to examine revenue and compare product performance.</p>
+            <a class="text-link" href="https://github.com/Sumanth4417/sql-ecommerce-business-analysis">View SQL analysis</a>
+          </article>
+          <article>
+            <p class="meta">Python · pandas · Matplotlib · Seaborn</p>
+            <h3>Sales Data Analysis</h3>
+            <p>I used Python to explore sales data and visualise the patterns I found.</p>
+            <a class="text-link" href="https://github.com/Sumanth4417/python-sales-data-analysis">View Python analysis</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="skills" aria-labelledby="skills-title">
+      <div class="split skills">
+        <h2 id="skills-title">Skills</h2>
+        <dl>
+          <div><dt>Web development</dt><dd>Responsive layouts, Elementor Pro, user flows and browser testing</dd></div>
+          <div><dt>Programming</dt><dd>Java, data structures and algorithms, JDBC, JUnit and Git</dd></div>
+          <div><dt>Data analysis</dt><dd>MySQL, Excel, Python and pandas, Power BI and Tableau</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="wrap section cv" id="cv" aria-labelledby="cv-title">
+      <div class="split">
+        <h2 id="cv-title">CV</h2>
+        <div>
+          <p>My public CV summarises my placement experience, projects and data analytics training. I’m interested in junior web development and graduate software roles.</p>
+          <a class="button outline" href="./cv.html">Read my public CV</a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap split">
+        <h2 id="contact-title">Contact</h2>
+        <div>
+          <p>You can find me on GitHub. If you have a question about one of my public projects, open an issue in its repository so I can see which part you’re referring to.</p>
+          <a class="button primary" href="https://github.com/Sumanth4417">Find me on GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Sumanth Dudala</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
